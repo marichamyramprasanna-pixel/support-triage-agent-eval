@@ -1,0 +1,28 @@
+﻿{
+    "generated_at_utc":  "2026-12-18T10:20:32Z",
+    "input_parity_check":  {
+                               "csv_records":  24,
+                               "json_records":  24,
+                               "parity_mismatches":  0,
+                               "status":  "PASS"
+                           },
+    "practice_suite":  {
+                           "total_cases":  24,
+                           "v1_baseline_pass":  24,
+                           "v1_success_rate":  100,
+                           "v2_guardrail_pass":  24,
+                           "v2_success_rate":  100
+                       },
+    "synthetic_guardrail_suite":  {
+                                      "total_cases":  10,
+                                      "v1_baseline_pass":  1,
+                                      "v1_baseline_failures":  9,
+                                      "v1_success_rate":  10,
+                                      "v2_guardrail_pass":  10,
+                                      "v2_success_rate":  100,
+                                      "missing_input_v1_pass":  "0/4",
+                                      "missing_input_v2_pass":  "4/4",
+                                      "constraint_v1_pass":  "0/5",
+                                      "constraint_v2_pass":  "5/5"
+                                  }
+}
